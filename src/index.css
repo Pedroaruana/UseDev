@@ -1,0 +1,98 @@
+@import 'tailwindcss';
+
+@theme {
+  --font-sans: 'Poppins', ui-sans-serif, system-ui, sans-serif;
+  --font-display: 'Orbitron', 'Poppins', ui-sans-serif, sans-serif;
+
+  --color-night: #0c0533;
+  --color-night-soft: #1b0d5c;
+  --color-grid: #5b3fd1;
+  --color-navy: #1b2559;
+  --color-violet: #7b2ff7;
+  --color-violet-deep: #5d1ed1;
+  --color-pink: #f25ce0;
+  --color-lime: #a3f03a;
+  --color-mist: #f0f0f3;
+  --color-line: #dcdce3;
+}
+
+@layer base {
+  html {
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  body {
+    @apply bg-white font-sans text-navy antialiased;
+  }
+
+  :focus-visible {
+    @apply outline-2 outline-offset-2 outline-violet;
+  }
+
+  h1,
+  h2,
+  h3 {
+    @apply font-display;
+  }
+}
+
+@layer components {
+  /* Piso quadriculado em perspectiva, assinatura visual do layout */
+  .retro-grid {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    background: radial-gradient(120% 80% at 50% 0%, var(--color-night-soft), var(--color-night) 60%);
+  }
+
+  .retro-grid::before {
+    content: '';
+    position: absolute;
+    inset: 35% -50% -60%;
+    z-index: -1;
+    background-image:
+      linear-gradient(to right, color-mix(in oklab, var(--color-grid) 70%, transparent) 1px, transparent 1px),
+      linear-gradient(to bottom, color-mix(in oklab, var(--color-grid) 70%, transparent) 1px, transparent 1px);
+    background-size: 56px 56px;
+    transform: perspective(420px) rotateX(62deg);
+    transform-origin: 50% 0;
+    mask-image: linear-gradient(to bottom, transparent, #000 25%);
+    animation: grid-run 6s linear infinite;
+  }
+
+  .toast-in {
+    animation: toast-in 220ms ease-out;
+  }
+
+  .bump {
+    animation: bump 320ms ease-out;
+  }
+}
+
+@keyframes grid-run {
+  to {
+    background-position: 0 56px;
+  }
+}
+
+@keyframes toast-in {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+}
+
+@keyframes bump {
+  40% {
+    transform: scale(1.35);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  ::before,
+  ::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}
