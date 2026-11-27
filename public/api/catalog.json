@@ -1,0 +1,113 @@
+{
+  "categories": [
+    { "slug": "roupas", "name": "Roupas", "image": "/images/categories/roupas.webp" },
+    { "slug": "decoracao", "name": "Decoração", "image": "/images/categories/decoracao.webp" },
+    { "slug": "canecas", "name": "Canecas", "image": "/images/categories/canecas.webp" },
+    { "slug": "acessorios", "name": "Acessórios", "image": "/images/categories/acessorios.webp" }
+  ],
+  "products": [
+    {
+      "id": "p1",
+      "slug": "camiseta-capy",
+      "name": "Camiseta Capy",
+      "description": "Camiseta 100% algodão.",
+      "details": "Estampa da capivara mais tranquila do deploy de sexta. Malha penteada fio 30.1, gola reforçada e caimento regular.",
+      "price": 28,
+      "category": "roupas",
+      "image": "/images/products/camiseta-capy.webp",
+      "colors": ["Bege", "Branca", "Cinza"],
+      "sizes": ["P", "M", "G", "GG"],
+      "stock": 12,
+      "promo": true
+    },
+    {
+      "id": "p2",
+      "slug": "mousepad-cafe",
+      "name": "Mousepad Café",
+      "description": "Mousepad com base emborrachada.",
+      "details": "Transformando café em <código/>. Superfície de tecido com bordas costuradas, 25 x 20 cm.",
+      "price": 18,
+      "category": "acessorios",
+      "image": "/images/products/mousepad-cafe.webp",
+      "stock": 30,
+      "promo": true
+    },
+    {
+      "id": "p3",
+      "slug": "caneca-bug",
+      "name": "Caneca Bug",
+      "description": "Caneca de cerâmica, 325 ml.",
+      "details": "Enquanto houver código, haverá bug. Pode ir ao micro-ondas e à lava-louças.",
+      "price": 28,
+      "category": "canecas",
+      "image": "/images/products/caneca-bug.webp",
+      "colors": ["Preta", "Branca", "Verde"],
+      "stock": 8,
+      "promo": true
+    },
+    {
+      "id": "p4",
+      "slug": "bone-404",
+      "name": "Boné 404",
+      "description": "Boné aba curva com regulagem.",
+      "details": "Cabeça não encontrada. Bordado frontal em alto relevo e fecho em metal.",
+      "price": 25,
+      "category": "roupas",
+      "image": "/images/products/bone-404.webp",
+      "colors": ["Preto"],
+      "stock": 5,
+      "promo": true
+    },
+    {
+      "id": "p5",
+      "slug": "quadro-while",
+      "name": "Quadro While",
+      "description": "Quadro com moldura preta, 30 x 40 cm.",
+      "details": "while (alive) { eat(); sleep(); code(); repeat(); }. Impressão fosca em papel 250 g.",
+      "price": 22,
+      "category": "decoracao",
+      "image": "/images/products/quadro-while.webp",
+      "stock": 15,
+      "promo": true
+    },
+    {
+      "id": "p6",
+      "slug": "copo-vida-de-dev",
+      "name": "Copo Vida de Dev",
+      "description": "Copo térmico inox, 500 ml.",
+      "details": "Mantém o café quente durante a daily inteira. Tampa com vedação anti-respingo.",
+      "price": 28,
+      "category": "canecas",
+      "image": "/images/products/copo-vida-de-dev.webp",
+      "stock": 10,
+      "promo": true
+    },
+    {
+      "id": "p7",
+      "slug": "abridor-de-garrafa",
+      "name": "Abridor de garrafa",
+      "description": "Abridor chaveiro em alumínio.",
+      "details": "Pra comemorar o merge sem conflito. Acabamento anodizado.",
+      "price": 12,
+      "category": "acessorios",
+      "image": "/images/products/abridor-de-garrafa.webp",
+      "colors": ["Azul", "Roxo"],
+      "stock": 40,
+      "promo": true
+    },
+    {
+      "id": "p8",
+      "slug": "camiseta-estagios",
+      "name": "Camiseta Estágios",
+      "description": "Camiseta 100% algodão.",
+      "details": "Os estágios da pessoa programadora, do \"funciona na minha máquina\" ao \"funciona em produção\".",
+      "price": 35,
+      "category": "roupas",
+      "image": "/images/products/camiseta-estagios.webp",
+      "colors": ["Preta", "Cinza"],
+      "sizes": ["P", "M", "G", "GG"],
+      "stock": 0,
+      "promo": true
+    }
+  ]
+}
