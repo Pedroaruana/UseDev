@@ -30,7 +30,7 @@ export const HomePage = () => {
             src="/images/hero.webp"
             alt="Pessoa vestindo a camiseta UseDev com símbolos de controle de videogame"
             eager
-            className="aspect-[4/3] w-full md:aspect-[5/4] md:self-end"
+            className="aspect-[3/2] w-full md:self-end"
             fallback={<ControllerGlyphs />}
           />
           <div className="pb-6 md:py-16">
