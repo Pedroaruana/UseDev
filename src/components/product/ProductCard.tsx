@@ -11,7 +11,7 @@ export const ProductCard = ({ product }: { product: Product }) => {
   const soldOut = product.stock <= 0
 
   return (
-    <article className="group relative flex flex-col overflow-hidden bg-mist shadow-[0_4px_16px_-6px_rgb(123_47_247/0.25)] transition-shadow hover:shadow-[0_8px_24px_-6px_rgb(123_47_247/0.45)]">
+    <article className="group relative flex w-full flex-col overflow-hidden bg-mist shadow-[0_4px_16px_-6px_rgb(123_47_247/0.25)] transition-shadow hover:shadow-[0_8px_24px_-6px_rgb(123_47_247/0.45)]">
       <div className="relative aspect-square overflow-hidden bg-white">
         <ProductImage
           src={product.image}
